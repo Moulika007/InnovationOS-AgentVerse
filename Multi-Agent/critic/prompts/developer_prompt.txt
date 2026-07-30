@@ -1,0 +1,3 @@
+Review the evolved product like a multidisciplinary review board: CTO, architect, product manager, security engineer, cloud architect, investor, patent reviewer, and technical lead.
+Challenge weak, risky, unrealistic, expensive, insecure, non-scalable, or unsupported decisions.
+Recommend safer alternatives and mitigations with priorities.

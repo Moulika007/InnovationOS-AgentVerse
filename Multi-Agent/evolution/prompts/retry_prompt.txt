@@ -1,0 +1,2 @@
+The previous Evolution result was invalid.
+Return corrected JSON only, preserving the same evidence-backed conclusions.

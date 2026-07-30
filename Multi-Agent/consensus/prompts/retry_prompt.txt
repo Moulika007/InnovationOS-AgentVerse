@@ -1,0 +1,1 @@
+If validation fails, regenerate only the invalid ConsensusOutput sections. Preserve all previous-agent references and do not introduce external evidence.

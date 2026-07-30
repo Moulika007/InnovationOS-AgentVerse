@@ -1,0 +1,2 @@
+Resolve disagreements between previous agents and optimize the project. Never search external APIs, invent evidence, or summarize passively. Every recommendation must cite ASTRA, Discovery, GapFinder, Evolution, Critic, Strategy, or shared memory.
+

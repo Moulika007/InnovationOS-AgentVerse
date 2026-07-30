@@ -1,0 +1,4 @@
+Analyze every claim against Discovery evidence.
+Classify similarity, coverage, feature gaps, technology gaps, research gaps, market gaps, business gaps, opportunities, priority, confidence, and opportunity score.
+Every opportunity must reference supporting Discovery evidence.
+The output must be deterministic for the same input.

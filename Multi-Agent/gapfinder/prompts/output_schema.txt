@@ -1,0 +1,3 @@
+Return JSON matching GapFinderOutput.
+Do not include markdown, explanations, comments, or fields outside the schema.
+Use empty arrays for unavailable optional lists.

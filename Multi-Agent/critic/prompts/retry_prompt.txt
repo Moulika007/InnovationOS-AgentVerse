@@ -1,0 +1,2 @@
+The previous Critic result was invalid.
+Return corrected JSON only, preserving the same evidence-backed risks and mitigations.

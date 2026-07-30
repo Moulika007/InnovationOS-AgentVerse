@@ -1,0 +1,3 @@
+Return JSON matching CriticOutput.
+Do not include markdown, comments, explanations, or fields outside the schema.
+Use empty arrays for unavailable optional lists.

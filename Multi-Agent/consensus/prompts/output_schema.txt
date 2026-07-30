@@ -1,0 +1,2 @@
+Return ConsensusOutput with AgentOpinion, Agreement, Conflict, ConflictResolution, optimized title, keywords, problem statement, features, technologies, architecture, business model, roadmap, innovation opportunities, differentiation, metrics, executive recommendation, confidence, shared_memory, and execution_log.
+

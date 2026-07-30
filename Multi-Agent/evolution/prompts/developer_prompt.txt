@@ -1,0 +1,3 @@
+Produce deterministic product evolution recommendations.
+Every version, feature change, technology change, architecture change, workflow change, and innovation opportunity must reference the supplied evidence or GapFinder gaps.
+Classify implementation priority and explain trade-offs.

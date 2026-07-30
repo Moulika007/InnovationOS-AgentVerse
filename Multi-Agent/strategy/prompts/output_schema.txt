@@ -1,0 +1,2 @@
+Return StrategyOutput with ArchitecturePlan, TechnologyRecommendation, RoadmapPhase, DevelopmentTask, InfrastructurePlan, DeploymentPlan, ScalabilityPlan, CostEstimate, TeamPlan, SuccessMetric, confidence, shared_memory, and execution_log.
+

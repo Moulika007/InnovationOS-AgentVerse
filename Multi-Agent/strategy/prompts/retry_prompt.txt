@@ -1,0 +1,1 @@
+If validation fails, regenerate only the invalid StrategyOutput sections. Preserve prior-agent references and do not introduce unsupported technologies or external evidence.
